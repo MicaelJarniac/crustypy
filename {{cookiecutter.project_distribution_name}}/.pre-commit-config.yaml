@@ -24,7 +24,7 @@ repos:
         types_or: [python, pyi]
         require_serial: true
 -   repo: https://github.com/astral-sh/uv-pre-commit
-    rev: '0.13.9'
+    rev: '0.13.10'
     hooks:
     -   id: uv-lock
 -   repo: https://github.com/crate-ci/typos
@@ -32,6 +32,6 @@ repos:
     hooks:
     -   id: typos
 -   repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: 'v1.32.0'
+    rev: 'v1.33.1'
     hooks:
     -   id: zizmor
